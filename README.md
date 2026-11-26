@@ -26,13 +26,13 @@
 
 <div align="center">
 
-💻 Computer Science Student passionate about Software Engineering.
+💻 Computer Science student at Zagazig University and Full Stack .NET Developer.
 
-🚀 Building full-stack applications using **ASP.NET Core & Angular**.
+🚀 Building job-ready web applications with **ASP.NET Core, C#, EF Core, SQL Server, and Angular**.
 
-🧠 Learning **Clean Architecture, Design Patterns & RESTful APIs**.
+🧠 Focused on **RESTful APIs, clean architecture, maintainable code, and scalable backend systems**.
 
-⚙️ Interested in Backend Development and scalable systems.
+⚙️ Interested in backend development, dashboards, and real-world CRUD workflows.
 
 🇪🇬 Based in Egypt.
 
