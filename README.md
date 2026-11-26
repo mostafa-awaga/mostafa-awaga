@@ -26,7 +26,7 @@
 
 <div align="center">
 
-💻 Computer Science student at Zagazig University and Full Stack .NET Developer.
+💻 FCI - IS Department student at Zagazig University and Full Stack .NET Developer.
 
 🚀 Building job-ready web applications with **ASP.NET Core, C#, EF Core, SQL Server, and Angular**.
 
